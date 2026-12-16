@@ -33,6 +33,16 @@
         /// <summary>
         /// The output is resumed (i.e. no longer paused) - usually recording output
         /// </summary>
-        OBS_WEBSOCKET_OUTPUT_RESUMED
+        OBS_WEBSOCKET_OUTPUT_RESUMED,
+
+        /// <summary>
+        /// The output has disconnected and is reconnecting.
+        /// </summary>
+        OBS_WEBSOCKET_OUTPUT_RECONNECTING,
+
+        /// <summary>
+        /// The output has reconnected successfully.
+        /// </summary>
+        OBS_WEBSOCKET_OUTPUT_RECONNECTED
     }
 }
